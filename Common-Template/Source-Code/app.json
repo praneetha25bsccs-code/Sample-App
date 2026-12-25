@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "MovingMate",
+    "slug": "movingmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FAF7F2",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.movingmate",
+      "backgroundColor": "#FAF7F2",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2B6FE8"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b733d185-170f-4bf0-a2fd-e8be8bbaf5bd"
+      }
+    },
+    "owner": "praneetha25bsccs"
+  }
+}
